@@ -1,0 +1,3 @@
+booking_id,channel_id,room_type,check_in,nights,status
+TEST-003,DIRECT,RT-STD,2028-02-10,2,CONFIRMED
+TEST-003,DIRECT,RT-STD,2028-02-10,2,CONFIRMED

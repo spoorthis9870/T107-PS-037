@@ -1,0 +1,5 @@
+room_type,room_name,physical_rooms,base_tariff,upgrade_to,max_adults
+RT-STD,Standard,30,4200.00,RT-DLX,3
+RT-DLX,Deluxe,20,5600.00,RT-PRM,3
+RT-PRM,Premier,15,8333.33,RT-STE,3
+RT-STE,Palace Suite,6,14500.00,,3
