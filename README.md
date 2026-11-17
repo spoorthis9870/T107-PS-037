@@ -139,7 +139,7 @@ python -m pytest -v
 
 ## 👩‍💻 Developer
 
-**Spoorthi S and Spoorthi Raya Palanker**
+**Spoorthi S and Spoorthi Raya Palankar**
 
 Information Science and Engineering Student
 
