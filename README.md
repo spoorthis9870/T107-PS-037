@@ -1,4 +1,4 @@
-# 🏨 Hotel Revenue Management System
+7# 🏨 Hotel Revenue Management System
 
 ## 📌 Project Overview
 
@@ -142,6 +142,9 @@ python -m pytest -v
 **Spoorthi S and Spoorthi Raya Palankar**
 
 Information Science and Engineering Student
+
+Demo video
+https://drive.google.com/file/d/10SfjQoQANuKU0CdUGDpW76TWr1Lq1suU/view?usp=drivesdk
 
 ## 🔗 GitHub Repository
 
