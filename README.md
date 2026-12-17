@@ -148,7 +148,7 @@ https://drive.google.com/file/d/10SfjQoQANuKU0CdUGDpW76TWr1Lq1suU/view?usp=drive
 
 ## 🔗 GitHub Repository
 
-[Hotel Revenue Management System](https://github.com/spoorthis9870/Hotel-Revenue-Management-System)
+[Hotel Revenue Management System](https://drive.google.com/file/d/1EXMHbjEq6TQ9zBXEOo1W7zR-3FyvtvS4/view?usp=drivesdk)
 
 ---
 
